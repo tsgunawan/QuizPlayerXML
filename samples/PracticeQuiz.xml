@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/Practice Quiz</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>Multiply</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What is \(6 \times 7\)?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answer fraction="0"><text>36</text></answer>
+    <answer fraction="100">
+      <text>42</text>
+      <feedback format="html"><text><![CDATA[<p>Six groups of seven make 42.</p>]]></text></feedback>
+    </answer>
+    <answer fraction="0"><text>48</text></answer>
+  </question>
+  <question type="numerical">
+    <name><text>Measure</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A rectangle is 3.5 cm wide and 4 cm long. Enter its area in square centimetres as a number.</p>]]></text>
+    </questiontext>
+    <defaultgrade>2</defaultgrade>
+    <answer fraction="100">
+      <text>14</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+  </question>
+  <question type="shortanswer">
+    <name><text>Name the shape</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>What is a polygon with five sides called?</p>]]></text>
+    </questiontext>
+    <defaultgrade>1</defaultgrade>
+    <usecase>0</usecase>
+    <answer fraction="100"><text>pentagon</text></answer>
+  </question>
+</quiz>

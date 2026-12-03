@@ -1,0 +1,14 @@
+[package]
+name = "quiz-player-xml"
+version = "1.0.0"
+edition = "2021"
+authors = ["Prof. Dr. Teddy Surya Gunawan"]
+description = "An offline practice player for Moodle XML quizzes"
+license = "GPL-3.0-or-later"
+
+[[bin]]
+name = "QuizPlayerXML"
+path = "src/main.rs"
+
+[profile.release]
+strip = true
